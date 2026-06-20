@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>United Football Club</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <input type="radio" name="view" id="view-home" hidden checked />
+  <input type="radio" name="view" id="view-team" hidden />
+  <input type="radio" name="view" id="view-matches" hidden />
+  <input type="radio" name="view" id="view-contact" hidden />
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <label for="view-home" class="brand">United FC</label>
+      <nav class="main-nav">
+        <label for="view-home">Home</label>
+        <label for="view-team">Team</label>
+        <label for="view-matches">Matches</label>
+        <label for="view-contact">Contact</label>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="view-section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Welcome to</span>
+          <h1>United Football Club</h1>
+          <p>Passion, teamwork, and a winning spirit. Simple, clean, and built to show the club’s story clearly.</p>
+          <div class="hero-actions">
+            <label for="view-team" class="btn btn-primary">Meet the Team</label>
+            <label for="modal-toggle" class="btn btn-secondary">Club Story</label>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOi_7_Bu8Yz6YnjZ87Ey-xWvGUSR9K73Tebg&s" alt="United Football Club image" class="hero-image" />
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="view-section section-light">
+      <div class="container">
+        <div class="section-header">
+          <h2>First Team</h2>
+          <p>Players built on trust, strength, and clear good style.</p>
+        </div>
+        <div class="player-grid">
+          <article class="player-card">
+            <h3>Samuel King</h3>
+            <p>Goalkeeper</p>
+          </article>
+          <article class="player-card">
+            <h3>Jordan White</h3>
+            <p>Right Back</p>
+          </article>
+          <article class="player-card">
+            <h3>Alex Rivera</h3>
+            <p>Center Back</p>
+          </article>
+          <article class="player-card">
+            <h3>Nico Bennett</h3>
+            <p>Left Back</p>
+          </article>
+          <article class="player-card">
+            <h3>Mateo Clark</h3>
+            <p>Defensive Midfield</p>
+          </article>
+          <article class="player-card">
+            <h3>Ethan Moore</h3>
+            <p>Central Midfield</p>
+          </article>
+          <article class="player-card">
+            <h3>Leo Foster</h3>
+            <p>Attacking Midfield</p>
+          </article>
+          <article class="player-card">
+            <h3>Owen Harris</h3>
+            <p>Right Wing</p>
+          </article>
+          <article class="player-card">
+            <h3>Mateo Cruz</h3>
+            <p>Left Wing</p>
+          </article>
+          <article class="player-card">
+            <h3>Amir Shaw</h3>
+            <p>Forward</p>
+          </article>
+          <article class="player-card">
+            <h3>Riley Brooks</h3>
+            <p>Striker</p>
+          </article>
+          <article class="player-card">
+            <h3>Isaac Reed</h3>
+            <p>Substitute / Goalkeeper</p>
+          </article>
+          <article class="player-card">
+            <h3>Tyler Wood</h3>
+            <p>Substitute / Defender</p>
+          </article>
+          <article class="player-card">
+            <h3>Caleb Scott</h3>
+            <p>Substitute / Midfield</p>
+          </article>
+          <article class="player-card">
+            <h3>Jordan Ellis</h3>
+            <p>Substitute / Forward</p>
+          </article>
+          <article class="player-card">
+            <h3>Mason Reed</h3>
+            <p>Substitute / Winger</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="matches" class="view-section container section-card">
+      <div class="section-header">
+        <h2>Upcoming Matches</h2>
+        <p>Keep an eye on the next fixtures and match day energy.</p>
+      </div>
+      <div class="match-grid">
+        <article class="match-card">
+          <h3>Home vs City Hawks</h3>
+          <p>Saturday · 5:00 PM</p>
+        </article>
+        <article class="match-card">
+          <h3>Away vs River Rangers</h3>
+          <p>Wednesday · 7:30 PM</p>
+        </article>
+        <article class="match-card">
+          <h3>Home vs Valley United</h3>
+          <p>Sunday · 3:00 PM</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="view-section section-alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Fan Hub</h2>
+          <p>Welcome to the heart of United Football Club. This is your dedicated space to connect with fellow supporters, share your matchday energy, and celebrate the beautiful game. Stand proud, chant loud, and let your voice be heard as part of our global football family.</p>
+        </div>
+        <div class="favorite-box">
+          <label>Favorite player</label>
+          <p class="favorite-note">Every generation has its icons. Cast your vote or showcase your ultimate United hero here. From legendary playmakers to defensive walls, let us know who inspires your love for the club.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <input type="checkbox" id="modal-toggle" class="modal-toggle" hidden />
+  <div class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modal-title">
+      <label class="close-button" for="modal-toggle" aria-label="Close modal">×</label>
+      <h2 id="modal-title">Our Club</h2>
+      <p>United Football Club is built on teamwork, respect, and clean style for fans. Our home is always open for supporters who love the game and the team.</p>
+      <ul>
+        <li>Simple design with strong structure</li>
+        <li>Flexbox for layout and Grid for players</li>
+        <li>HTML and CSS only, no JavaScript</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
